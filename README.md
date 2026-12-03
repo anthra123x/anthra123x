@@ -1,18 +1,18 @@
 # Andrés Camilo Martínez
 
-Fullstack software developer and systems engineering student. Daily Linux user (CachyOS / Arch).
-Focused on scalable web architectures, relational persistence, and AI-augmented engineering workflows.
+Fullstack software developer and Systems Engineering student with 2 years of focused, serious development (2024—Present). Daily Linux user (CachyOS / Arch Linux with Hyprland).
+Focused on modular web architectures, relational and document persistence, Linux automation, and AI-augmented engineering workflows.
 
 > "Talk is cheap. Show me the code." — Linus Torvalds
 
 ---
 
-### Engineering Principles
+### How I Work & Engineering Principles
 
-- **Data structures and architecture first**: Software designed around solid data models and their relationships. Strict typing and clear separation of concerns without unnecessary abstraction layers.
-- **AI-augmented engineering**: Leveraging Large Language Models (LLMs), agentic workflows, and automation as technical multipliers for architectural design, testing, and refactoring.
-- **Native Linux environment**: Terminal-driven development on CachyOS / Arch Linux (Zsh, Neovim, Shell scripting, and Docker containers).
-- **Production-oriented**: Tested, maintainable code engineered to solve real-world problems with minimal operational friction.
+- **Data models and modular boundaries first**: Software structured around clear relational/domain schemas, isolated contexts, strict PHP/TypeScript contracts, and transactional integrity.
+- **AI-augmented engineering & deterministic tooling**: Leveraging LLMs alongside custom-built Agent Skills (`desktop-control-skill`, `Document Studio`) to automate real-browser E2E audits, technical documentation, and repeatable testing.
+- **Native Linux workstation**: Terminal-driven daily workflow on CachyOS / Arch Linux (`my_linux` / OMICRON on Hyprland + Wayland), Shell automation, and Docker containers.
+- **Production-oriented & collaborative**: Tested software shipped to production (PHPUnit, Pest, Larastan, Vitest, Jest, CDP audits) and built cleanly in shared team repositories.
 
 ---
 
@@ -20,35 +20,47 @@ Focused on scalable web architectures, relational persistence, and AI-augmented 
 
 | Subsystem | Technologies & Tools | Focus |
 | :--- | :--- | :--- |
-| **Languages** | `TypeScript` `JavaScript` `Rust` `Python` `PHP` `Bash / POSIX Shell` `SQL` | Strict typing, low-latency compute, scripting, and queries |
-| **Frontend & UI** | `Next.js 16` `React 19` `Angular 22` `Tailwind CSS` `Electron` | App Router, Server Actions, reactive SPAs, and desktop tooling |
-| **Backend & Data** | `Node.js` `Laravel 13` `PostgreSQL` `Prisma ORM` `Supabase` | RESTful services, relational modeling, and data integrity |
-| **AI & Automation** | `OpenAI API` `Anthropic API` `Gemini API` `Vercel AI SDK` | Agentic workflows, SSE streaming, and SDLC automation |
-| **Infrastructure & Dev** | `Linux (CachyOS/Arch)` `Docker` `Git` `GitHub Actions` `Neovim` | Reproducible environments, CI/CD, and terminal-based editing |
+| **Languages** | `TypeScript` `JavaScript` `PHP 8.5` `Python` `Rust` `Bash / POSIX Shell` `SQL` | Strict typing, backend domains, scripting, and low-level tooling |
+| **Frontend & UI** | `React 19` `Inertia.js v2` `Angular 22` `Next.js 16` `Tailwind CSS v4` `TanStack Query v5` | Reactive SPAs, SSR/hybrid apps, and zero-overflow interfaces |
+| **Backend & Data** | `Laravel 12/13` `Node.js` `Express 5` `PostgreSQL 18` `MongoDB / Mongoose` | Modular monoliths, typed REST APIs, and ACID/document persistence |
+| **AI & Agent Tooling** | `Agent Skills (SKILL.md)` `Chrome DevTools Protocol` `SSE Streaming` `OpenXML / CSS Paged Media` | Real-browser QA automation, streaming tutors, and PDF/PPTX engines |
+| **Infrastructure & Linux** | `Linux (CachyOS / Arch)` `Hyprland / Wayland` `Docker` `Git` `Vercel` | Reproducible environments, cgroups v2 isolation, and CI/CD |
 
 ---
 
-### Implementations & Projects
+### Projects & Collaborations
 
-- **[Entropiq](https://github.com/anthra123x/Entropiq)**  
-  Open quantum systems and microstructure dynamics framework for high-frequency quantitative finance. Zero-allocation computational hot path in Rust (~1.09 µs/tick).  
-  `Rust` · `Quantitative Finance` · `HFT` · `Market Microstructure`
+#### Featured Projects
 
-- **[Nova ERP](https://github.com/anthra123x/NovaERP)**  
-  Omnichannel commercial management platform featuring point of sale (POS), real-time inventory tracking, and an integrated AI assistant.  
-  `Next.js` · `TypeScript` · `PostgreSQL` · `Tailwind CSS` · `AI Integration`
+- **[Vape House (`VAPRZ Bogotá`)](https://github.com/anthra123x/vape-house)** · [Live Production](https://vape-house-ten.vercel.app)  
+  Modular domain-structured e-commerce platform built with Laravel 12 (PHP 8.5), Inertia.js v2, React 19, TypeScript, Tailwind CSS v4, and PostgreSQL 18. Includes 18+ compliance checks, 19% VAT COP pricing, transactional `SELECT ... FOR UPDATE` inventory locking, loyalty points, coupons, and Sentry observability.  
+  `Laravel 12` · `PHP 8.5` · `React 19` · `TypeScript` · `PostgreSQL 18`
 
-- **[SysEng Academy](https://github.com/anthra123x/SysEngAcademy)**  
-  Interactive learning platform for systems engineering students with structured study paths, course progress tracking, and multi-provider AI tutoring with SSE streaming.  
-  `Angular 22` · `Laravel 13` · `PostgreSQL` · `TypeScript` · `AI Streaming`
+- **[SysEng Academy](https://github.com/anthra123x/SysEngAcademy)** · [Live Production](https://www.sysengacademy.site)  
+  Interactive learning platform for Systems Engineering students featuring structured study paths, server-side quiz grading, stateless JWT auth with file caching in Laravel 13, an Angular 22 standalone SPA with Signals, and real-time multi-provider AI tutoring over SSE streaming.  
+  `Angular 22` · `Laravel 13` · `PostgreSQL` · `TypeScript` · `AI SSE Streaming`
 
-- **[my_linux](https://github.com/anthra123x/my_linux)**  
-  Personal Linux environment, dotfiles, and system automation: Wayland configuration, kernel tuning, custom Rust utilities, and terminal tooling.  
-  `Linux` · `CachyOS / Arch` · `Bash / Shell` · `Rust` · `Wayland`
+- **[my_linux (`OMICRON`)](https://github.com/anthra123x/my_linux)**  
+  High-performance Wayland desktop environment and modular Cell architecture on CachyOS / Arch Linux powered by Hyprland 0.57, Quickshell, Fish, VA-API Wallmotion, and native Rust daemons (`hypr-workspace-governor`, `cell-powerd`) enforcing `cgroups v2` CPU isolation under `< 1.4 MB RAM`.  
+  `Linux` · `CachyOS / Hyprland` · `Rust` · `QML` · `Bash / Python`
 
-- **[Sentinel-QA](https://github.com/anthra123x/Sentinel-QA)**  
-  Defensive security audit tool (OWASP Top 10), synthetic load testing with k6, and API payload fuzzing.  
-  `TypeScript` · `Node.js` · `Linux Shell` · `k6`
+- **[desktop-control-skill](https://github.com/anthra123x/desktop-control-skill)**  
+  Zero-npm-dependency Agent Skill for browser automation over Chrome DevTools Protocol (native Node.js 24 `WebSocket`, isolated tabs, `Fetch` mocking, desktop/mobile overflow checks) and native Hyprland / Wayland desktop orchestration (`hyprctl`, `grim`, `wtype`, `wl-clipboard`).  
+  `Node.js 24` · `JavaScript` · `CDP 1.3` · `Bash` · `Hyprland`
+
+- **[Document Studio](https://github.com/anthra123x/document-studio-skill)**  
+  Editorial design suite and modular Python library (`document_studio`) paired with a `SKILL.md` agent specification. Generates deterministic technical PDFs (CSS Paged Media via headless Chromium, zero-gap pagination, vector diagrams) and widescreen 16:9 OpenXML PPTX decks.  
+  `Python` · `CSS Paged Media` · `OpenXML` · `Agent Skills`
+
+#### Collaborative Work
+
+- **[LOBO — Club de Entrenamiento](https://github.com/santiagolobosilva20-cmd/LOBO)** *(Co-developed · 11 commits with Junior Santiago Lobo)*  
+  Gym operations platform built as a Laravel 13 Modular Monolith across 6 bounded contexts (`Shared`, `Members`, `Plans`, `Billing`, `Scheduling`, `Dashboard`) enforced with architecture tests, Larastan level 8, and Pest, paired with a React 19 + TypeScript + TanStack Query v5 + Vitest SPA.  
+  `Laravel 13` · `PHP 8.5` · `React 19` · `PostgreSQL 18` · `TanStack Query`
+
+- **[EduConnect Backend](https://github.com/Duran24062005/educonnect-backend)** · [Live API](https://educonnect-backend-ten.vercel.app/) *(Repository collaborator on team led by Alexi Durán)*  
+  Modular LMS REST API built with Node.js 20, Express 5, TypeScript, and MongoDB/Mongoose featuring role-based JWT auth, Zod validation, signed AWS S3 storage, Swagger UI, and Jest/Supertest.  
+  `Node.js 20` · `Express 5` · `TypeScript` · `MongoDB` · `Vercel`
 
 ---
 
