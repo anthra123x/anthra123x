@@ -67,5 +67,6 @@ Focused on modular web architectures, relational and document persistence, Linux
 ### Contact & Links
 
 - **Portfolio**: [www.anthra123x.dev](https://www.anthra123x.dev/)
+- **LinkedIn**: [linkedin.com/in/anthra123x](https://www.linkedin.com/in/anthra123x)
 - **GitHub**: [github.com/anthra123x](https://github.com/anthra123x)
 - **Email**: [andrescamilomartinez330@gmail.com](mailto:andrescamilomartinez330@gmail.com)
